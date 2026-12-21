@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-cream: #F7F2EA;
+  --color-warm-white: #FBF8F3;
+  --color-champagne: #EDE4D6;
+  --color-mauve: #B9A28A;
+  --color-deep-mauve: #927358;
+  --color-sage: #789087;
+  --color-sage-dark: #789087;
+  --color-blush: #EADDD0;
+  --color-text-dark: #49382D;
+  --color-text-mid: #927358;
+  --color-text-light: #927358;
+  --color-card-bg: #FFFFFF;
+  --color-border: rgba(146, 115, 88, 0.2);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-outfit);
+  --font-serif: var(--font-cormorant-garamond);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-text-dark);
+}
+
+.has-cursor,
+.has-cursor * {
+  cursor: none;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

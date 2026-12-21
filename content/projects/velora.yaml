@@ -1,0 +1,53 @@
+title: Velora
+featured: true
+description: >-
+  A MERN e-commerce platform with a customer storefront and a separate admin
+  panel for managing the store.
+tags:
+  - MongoDB
+  - Express
+  - React
+  - Node.js
+image: /projects/velora/image.png
+screenshots:
+  - /projects/velora/screenshots/0.png
+  - /projects/velora/screenshots/1.png
+  - /projects/velora/screenshots/2.png
+  - /projects/velora/screenshots/3.png
+  - /projects/velora/screenshots/4.png
+  - /projects/velora/screenshots/5.png
+  - /projects/velora/screenshots/6.png
+  - /projects/velora/screenshots/7.png
+  - /projects/velora/screenshots/8.png
+githubUrl: https://github.com/sujataphad/Velora-
+liveUrl: https://velora-main.vercel.app/            https://velora-yl4m.vercel.app/
+tagline: A fashion storefront with its own admin panel
+role: Solo Project
+duration: 4-5 months
+problem: >-
+  Small clothing brands often lack an affordable, custom online store. I built
+  Velora as a full-stack storefront where customers can browse collections, pick
+  colours and sizes, and where the owner manages products from a separate admin
+  panel
+solution:
+  - A customer storefront for browsing products
+  - A separate admin panel to manage them
+  - Cart and checkout
+  - 'Wishlist for clothes '
+stack:
+  - tech: React
+    use: storefront and admin UI
+  - tech: Node.js + Express
+    use: REST APIs
+  - tech: MongoDB + Mongoose
+    use: data storage
+features:
+  - name: Product browsing by collection
+  - name: Product page with colour and size selection
+  - name: Admin Panel
+    benefit: admin can manage products and track delivery
+architecture:
+  - Frontend and backend deployed on Vercel
+challenges: []
+future:
+  - 'Adding Online payment method '

@@ -1,0 +1,52 @@
+title: ApplyNest
+featured: true
+description: >-
+  A MERN job application tracker with a Kanban board and an analytics dashboard,
+  built to keep every application in one place.
+tags:
+  - MongoDB
+  - Express
+  - React
+  - Node.js
+  - JWT
+image: /projects/apply-nest/image.png
+screenshots:
+  - /projects/apply-nest/screenshots/0.png
+  - /projects/apply-nest/screenshots/1.png
+  - /projects/apply-nest/screenshots/2.png
+  - /projects/apply-nest/screenshots/3.png
+githubUrl: https://github.com/sujataphad/ApplyNest
+liveUrl: apply-nest.netlify.app
+tagline: Every application in one place
+role: Solo project
+duration: 4-5 months
+problem: >-
+  Managing job and internship applications across different platforms gets
+  overwhelming. I wanted one place to track them and see my progress along with
+  all notes related to that application
+solution:
+  - Track every application in one place
+  - 'Move applications through stages on a Kanban board '
+  - Monitor progress on an analytics dashboard
+  - 'Notes for every application '
+stack:
+  - tech: React
+    use: user interface
+  - tech: Node.js + Express
+    use: REST APIs
+  - tech: MongoDB
+    use: data storage
+  - tech: JWT
+    use: authentication
+features:
+  - name: Kanban board
+    benefit: ' see the stage of every application at a glance'
+  - name: Analytics dashboard
+    benefit: Detailed analysis of job applications
+architecture:
+  - Frontend on Netlify
+  - backend on Render
+  - JWT-based login protects each user's data
+  - MongoDB for storing data
+challenges: []
+future: []
